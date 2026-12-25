@@ -4,7 +4,7 @@
 
 ## إضافة عمل
 
-1. أضف العمل إلى `projects.json` (في `works` أو `clients` أو `tools`)، ولقطةً له في `images/thumb-<repo>.webp` بمقاس 640×360.
+1. أضف العمل بالكاتب الواحد `python3 ~/studio/scripts/بوابة-المشاريع.py` (يكتب `projects.json` في `works` أو `clients` أو `tools`، ولا يُعدَّل باليد)، ولقطةً له في `images/thumb-<repo>.webp` بمقاس 640×360.
 2. شغّل `python3 build.py`. يبني `index.html` ويحسب العدد والشهور بنفسه.
 3. شغّل بوابة الويب من جذر المستودع: `bash ~/khaldoun-projects/khaldoun-web-starter/scripts/بوابة-الويب.sh`.
 
